@@ -6,12 +6,12 @@ AllowWorkWoHardware=yes
 
 general0platform0cpu=xxx
 
-eeg0record0extleads0enable=0
+eeg0record0extleads0enable=1
 eeg0stimulation0advanced0enable=0
 eeg0ep0baep0enable=0
 eeg0bfb0enable=0
-eeg0video0enable=1
+eeg0video0enable=0
 eeg0processing0coherency0enable=0
 eeg0processing0crosscorrelation0enable=0
 
-Signature=lÚ”;Ø¯¹ùŠFìÒ¢„Éµù9K«1¸Yåü\J RÔÓp¾;™é×!V"œïOÆQóçãƒ^¸C)8
+Signature=Ôé2Ã¤·íóQ»®X)ñ »ßöš¼)w Ó…d^âÍ²Ü,@eï*„¥é´¾®tÆ™ ‘#ÌAšáÃ!Ä$
