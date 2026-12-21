@@ -2,7 +2,7 @@
 HDDserialNumber=
 HardwareserialNumber=
 ;ExpiredDate=1 Mar, 2019
-AllowWorkWoHardware=no
+AllowWorkWoHardware=yes
 
 general0platform0cpu=xxx
 general0calibration0enable=0
@@ -15,4 +15,5 @@ eeg0video0enable=0
 eeg0processing0coherency0enable=0
 eeg0processing0crosscorrelation0enable=0
 
-Signature=cK1©MÁ}Óö•¿M“\Æd4˜†ê„Ÿ|ÂÉþÂªoðdïüeÍ&kïjl¡1åô6[P¥]gVp/=
+Signature=X¡E‘S¿—T’Ä?"õS©¯d¾‡R$¶iGÌî‘á	@
+®­£Gï:[5hÊØ>èj™@”XÚÔ‡¸V
